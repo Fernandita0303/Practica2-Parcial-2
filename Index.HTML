@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Índice · IDGS · UTSC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Índice · Ingeniería en Desarrollo y Gestión de Software (IDGS)</h1>
+    <p>Universidad Tecnológica de Santa Catarina (UTSC)</p>
+    <button id="btnTema" class="btn">Cambiar tema</button>
+  </header>
+
+  <main class="container">
+    <!-- CAMBIO 1: Tabla de materias -->
+    <section id="materias" class="card">
+      <h2>Materias (Ejemplo)</h2>
+      <p class="muted">Lista demostrativa de asignaturas típicas en IDGS.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Materia</th>
+              <th>Tipo</th>
+              <th>Créditos</th>
+              <th>Profesor(a)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Programación Orientada a Objetos</td>
+              <td>Teórico–Práctico</td>
+              <td>8</td>
+              <td>M. García</td>
+            </tr>
+            <tr>
+              <td>Bases de Datos</td>
+              <td>Teórico–Práctico</td>
+              <td>8</td>
+              <td>L. Hernández</td>
+            </tr>
+            <tr>
+              <td>Desarrollo Web</td>
+              <td>Práctico</td>
+              <td>6</td>
+              <td>C. Torres</td>
+            </tr>
+            <tr>
+              <td>Sistemas Operativos</td>
+              <td>Teórico</td>
+              <td>6</td>
+              <td>R. Ortega</td>
+            </tr>
+            <tr>
+              <td>Redes de Computadoras</td>
+              <td>Teórico–Práctico</td>
+              <td>7</td>
+              <td>A. Pérez</td>
+            </tr>
+            <tr>
+              <td>Calidad de Software</td>
+              <td>Teórico–Práctico</td>
+              <td>6</td>
+              <td>N. Salas</td>
+            </tr>
+            <tr>
+              <td>Matemáticas Discretas</td>
+              <td>Teórico</td>
+              <td>6</td>
+              <td>P. Ramírez</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CAMBIO 2: Turnos y horarios -->
+    <section id="turnos" class="card">
+      <h2>Turnos y Horarios</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Turno Matutino</h3>
+          <ul class="list">
+            <li>Lunes a Viernes: 7:00–13:00</li>
+            <li>Laboratorios disponibles: 13:00–14:00</li>
+            <li>Tutorías: Miércoles 12:00–13:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Turno Vespertino</h3>
+          <ul class="list">
+            <li>Lunes a Viernes: 13:00–19:00</li>
+            <li>Laboratorios disponibles: 12:00–13:00</li>
+            <li>Tutorías: Jueves 18:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" id="actualizado"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 · Proyecto escolar · Fernanda Martinez</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
